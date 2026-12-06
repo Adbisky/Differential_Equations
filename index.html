@@ -283,7 +283,22 @@
               <p class="math">\(y_h = C e^{-\int P(x)\,dx}\)</p>`,
             "nonhomogeneous-examples": String.raw`Solve the associated homogeneous equation:
               <p class="math">\(\dfrac{dy_h}{dx} + 2y_h = 0\)</p>
-              <p class="math">\(y_h = C e^{-2x}\)</p>`,
+              Rearrange the equation to isolate the derivative:
+              <p class="math">\(\dfrac{dy_h}{dx} = -2y_h\)</p>
+              For \(y_h \ne 0\), divide both sides by \(y_h\):
+              <p class="math">\(\dfrac{1}{y_h}\dfrac{dy_h}{dx} = -2\)</p>
+              Separate the variables:
+              <p class="math">\(\dfrac{1}{y_h}\,dy_h = -2\,dx\)</p>
+              Integrate both sides:
+              <p class="math">\(\int \dfrac{1}{y_h}\,dy_h = -\int 2\,dx\)</p>
+              Evaluate the integrals:
+              <p class="math">\(\ln |y_h| = -2x + C_0\)</p>
+              Exponentiate both sides:
+              <p class="math">\(|y_h| = e^{-2x+C_0} = e^{C_0}e^{-2x}\)</p>
+              Absorb the sign and \(e^{C_0}\) into a nonzero real constant \(C\):
+              <p class="math">\(y_h = C e^{-2x}, \quad C \in \mathbb{R}\setminus\{0\}\)</p>
+              The zero solution is also a solution; including it gives:
+              <p class="math">\(y_h = C e^{-2x}, \quad C \in \mathbb{R}\)</p>`,
           },
           {
             homogeneous: String.raw`<strong>4. Integrate both sides</strong>
@@ -320,7 +335,9 @@
               <p class="math">\(\dfrac{dC}{dx}e^{-2x} - 2C(x)e^{-2x} + 2C(x)e^{-2x} = 4\)</p>
               <p class="math">\(\dfrac{dC}{dx}e^{-2x} = 4\)</p>
               Multiply both sides by \(e^{2x}\):
-              <p class="math">\(\dfrac{dC}{dx} = 4e^{2x}\)</p>`,
+              <p class="math">\(\dfrac{dC}{dx} = 4e^{2x}\)</p>
+              Separate variables:
+              <p class="math">\(\mathrm{d}C = 4e^{2x}\,\mathrm{d}x\)</p>`,
           },
           {
             homogeneous: String.raw`<strong>6. Solve for \(y\) and verify</strong>
@@ -341,13 +358,10 @@
               <p class="math">\(\left(\forall x \in \mathbb{R},\ Ce^{-2x} = 0 \land e^{-2x} \ne 0\right) \implies C = 0\)</p>
               <p class="math">\(C \in \left(\mathbb{R}\setminus\{0\}\right)\cup\{0\} \implies C \in \mathbb{R}\)</p>
               <p class="math">\(y = C e^{-2x}, \quad C \in \mathbb{R}\)</p>`,
-            nonhomogeneous: String.raw`<strong>6. Integrate to find \(C(x)\)</strong>
+            nonhomogeneous: String.raw`<strong>6. Integrate both sides</strong>
+              In this case, the goal is to determine \(C(x)\).
               <p class="math">\(C(x) = \int Q(x)e^{\int P(x)\,dx}\,dx\)</p>`,
-            "nonhomogeneous-examples": String.raw`Integrate the equation:
-              <p class="math">\(\dfrac{dC}{dx} = 4e^{2x}\)</p>
-              Separate variables:
-              <p class="math">\(\mathrm{d}C = 4e^{2x}\,\mathrm{d}x\)</p>
-              Integrate both sides:
+            "nonhomogeneous-examples": String.raw`In this case, the goal is to determine \(C(x)\).
               <p class="math">\(\int \mathrm{d}C = \int 4e^{2x}\,\mathrm{d}x\)</p>
               <p class="math">\(C(x) = 4\int e^{2x}\,\mathrm{d}x\)</p>
               <p class="math">\(C(x) = 4\cdot \dfrac{1}{2}e^{2x} + C_0\)</p>
@@ -411,7 +425,22 @@
               <p class="math">\(y_h = C e^{-\int P(x)\,dx}\)</p>`,
             "nonhomogeneous-examples": String.raw`Rozwiąż odpowiadające równanie jednorodne:
               <p class="math">\(\dfrac{dy_h}{dx} + 2y_h = 0\)</p>
-              <p class="math">\(y_h = C e^{-2x}\)</p>`,
+              Przekształć równanie, aby wyznaczyć pochodną:
+              <p class="math">\(\dfrac{dy_h}{dx} = -2y_h\)</p>
+              Dla \(y_h \ne 0\) podziel obie strony przez \(y_h\):
+              <p class="math">\(\dfrac{1}{y_h}\dfrac{dy_h}{dx} = -2\)</p>
+              Rozdziel zmienne:
+              <p class="math">\(\dfrac{1}{y_h}\,dy_h = -2\,dx\)</p>
+              Scałkuj obie strony:
+              <p class="math">\(\int \dfrac{1}{y_h}\,dy_h = -\int 2\,dx\)</p>
+              Oblicz całki:
+              <p class="math">\(\ln |y_h| = -2x + C_0\)</p>
+              Zastosuj funkcję wykładniczą do obu stron:
+              <p class="math">\(|y_h| = e^{-2x+C_0} = e^{C_0}e^{-2x}\)</p>
+              Włącz znak oraz \(e^{C_0}\) do niezerowej stałej rzeczywistej \(C\):
+              <p class="math">\(y_h = C e^{-2x}, \quad C \in \mathbb{R}\setminus\{0\}\)</p>
+              Rozwiązaniem jest także funkcja zerowa; uwzględniając ją, otrzymujemy:
+              <p class="math">\(y_h = C e^{-2x}, \quad C \in \mathbb{R}\)</p>`,
           },
           {
             homogeneous: String.raw`<strong>4. Scałkuj obie strony</strong>
@@ -448,7 +477,9 @@
               <p class="math">\(\dfrac{dC}{dx}e^{-2x} - 2C(x)e^{-2x} + 2C(x)e^{-2x} = 4\)</p>
               <p class="math">\(\dfrac{dC}{dx}e^{-2x} = 4\)</p>
               Pomnóż obie strony przez \(e^{2x}\):
-              <p class="math">\(\dfrac{dC}{dx} = 4e^{2x}\)</p>`,
+              <p class="math">\(\dfrac{dC}{dx} = 4e^{2x}\)</p>
+              Rozdziel zmienne:
+              <p class="math">\(\mathrm{d}C = 4e^{2x}\,\mathrm{d}x\)</p>`,
           },
           {
             homogeneous: String.raw`<strong>6. Wyznacz \(y\) i sprawdź rozwiązanie</strong>
@@ -469,13 +500,10 @@
               <p class="math">\(\left(\forall x \in \mathbb{R},\ Ce^{-2x} = 0 \land e^{-2x} \ne 0\right) \implies C = 0\)</p>
               <p class="math">\(C \in \left(\mathbb{R}\setminus\{0\}\right)\cup\{0\} \implies C \in \mathbb{R}\)</p>
               <p class="math">\(y = C e^{-2x}, \quad C \in \mathbb{R}\)</p>`,
-            nonhomogeneous: String.raw`<strong>6. Scałkuj, aby wyznaczyć \(C(x)\)</strong>
+            nonhomogeneous: String.raw`<strong>6. Scałkuj obie strony</strong>
+              W tym przypadku celem jest wyznaczenie \(C(x)\).
               <p class="math">\(C(x) = \int Q(x)e^{\int P(x)\,dx}\,dx\)</p>`,
-            "nonhomogeneous-examples": String.raw`Scałkuj równanie:
-              <p class="math">\(\dfrac{dC}{dx} = 4e^{2x}\)</p>
-              Rozdziel zmienne:
-              <p class="math">\(\mathrm{d}C = 4e^{2x}\,\mathrm{d}x\)</p>
-              Scałkuj obie strony:
+            "nonhomogeneous-examples": String.raw`W tym przypadku celem jest wyznaczenie \(C(x)\).
               <p class="math">\(\int \mathrm{d}C = \int 4e^{2x}\,\mathrm{d}x\)</p>
               <p class="math">\(C(x) = 4\int e^{2x}\,\mathrm{d}x\)</p>
               <p class="math">\(C(x) = 4\cdot \dfrac{1}{2}e^{2x} + C_0\)</p>
